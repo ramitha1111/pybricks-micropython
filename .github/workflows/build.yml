@@ -113,6 +113,7 @@ jobs:
         hub: [cityhub, essentialhub, movehub, nxt, primehub, technichub, ev3, buildhat]
     needs: [mpy_cross, arm_toolchain_cache]
     runs-on: ubuntu-24.04
+    timeout-minutes: 20
     permissions:
       contents: write
     steps:
